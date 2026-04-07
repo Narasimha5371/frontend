@@ -4,7 +4,6 @@ const isPublicRoute = createRouteMatcher([
   "/",
   "/sign-in(.*)",
   "/sign-up(.*)",
-  "/api/proxy(.*)",
 ]);
 
 export default clerkMiddleware((auth, request) => {
